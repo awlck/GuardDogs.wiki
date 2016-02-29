@@ -6,13 +6,15 @@ Currently anyone can create Guard Dogs. The `guarddogs.admin` permission allows 
 
 # Basic Materials
 
-`/guarddogs materials [create|disable|ignore] [Material]` - set the material used to create or disable Guard Dogs, or have a Guard Dog ignore a player, to the given material. Please use the material names listed [https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html](on this page) in the "Enum Constant Summary" section.
+`/guarddogs materials [create|disable|ignore] [Material]` - set the material used to create or disable Guard Dogs, or have a Guard Dog ignore a player, to the given material. Please use the material names listed [on this page](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) in the "Enum Constant Summary" section.
 
 # Notifications
 
 `/guarddogs [enable|disable] notifyupdates` - choose whether or not players with the `guarddogs.admin` permission should be notified about plugin updates.
 
 # Special Abilities
+It is recommended that you first read the [page about special abilities](https://github.com/ArdiMaster/GuardDogs/wiki/Special-Abilities) to get a better understanding of what these options do :) .
+
 ## Enabling/Disabling
 
 `/guarddogs [enable|disable] [extradamage|ignitechance|teleport]` - enables or disables the given special ability.
@@ -26,4 +28,4 @@ Currently anyone can create Guard Dogs. The `guarddogs.admin` permission allows 
 
 ## Materials
 
-`/guarddogs materials [extradamage|ignitechance|teleport] [Material]` - set the material used for the specified special ability to the given material. Please use the material names listed [https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html](on this page) in the "Enum Constant Summary" section.
+`/guarddogs materials [extradamage|ignitechance|teleport] [Material]` - set the material used for the specified special ability to the given material. Please use the material names listed [on this page](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) in the "Enum Constant Summary" section.
