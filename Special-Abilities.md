@@ -10,4 +10,4 @@ Guard Dogs can have a random chance of setting their enemies on fire! To achieve
 
 ## Teleporting Home when Low on Health
 
-**Description coming soon** (sorry)
+Guard Dogs can teleport back to their home locations when they are low on health. To achieve this, right-click your guard dog with an ender pearl in hand. One ender pearl will be removed from your inventory, and your dog will have the ability to teleport home *one time*. You can repeat this procedure to allow more teleports until you hit your server's maximum (defaults to 16). Once your guard dog teleported home, you can repeat these steps to "refill" its teleportation contingent.
